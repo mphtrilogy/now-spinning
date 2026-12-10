@@ -213,6 +213,91 @@ select option{background:white}
   .form-wrap{padding:1.25rem}
   .masthead-right{gap:6px}
 }
+
+/* ═════════ COLLECTION (owner-only) ═════════ */
+main.wide{max-width:1280px}
+.coll-bar{display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;margin-bottom:0.9rem}
+.coll-bar .search-input{min-width:200px}
+.coll-modes{display:flex;gap:2px;background:var(--off);border:1px solid var(--rule);border-radius:4px;padding:3px;width:max-content;max-width:100%;margin-bottom:1rem}
+.coll-modes .nav-pill{padding:7px 18px}
+.coll-tools{display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;margin:0 0 1.1rem;font-family:var(--font-cond);font-size:0.7rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+.coll-tools .btn{padding:7px 14px;font-size:0.7rem}
+.coll-tools label.btn{display:inline-block}
+.coll-empty{background:var(--white);border:1px dashed var(--rule2);border-radius:6px;padding:2.5rem 1.5rem;text-align:center;color:var(--ink2)}
+.coll-empty h2{font-family:var(--font-head);font-size:1.15rem;margin-bottom:0.5rem}
+.coll-empty p{font-size:0.9rem;color:var(--muted);margin-bottom:1rem}
+
+.cph{width:100%;height:100%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8%;text-align:center;color:#efe9df;overflow:hidden;background:#2a2622}
+.cph span{font-family:var(--font-head);font-weight:700;font-size:clamp(0.6rem,1.1vw,0.95rem);line-height:1.15;word-break:break-word}
+.cph em{font-family:var(--font-body);font-size:clamp(0.5rem,0.9vw,0.8rem);opacity:0.75;line-height:1.15;word-break:break-word}
+.cimg{width:100%;height:100%;object-fit:cover;display:block}
+
+/* dark stage */
+.stage{background:#14110f;border-radius:8px;padding:2rem 1rem 1.6rem;display:flex;flex-direction:column;align-items:center;color:#efe9df;position:relative;overflow:hidden}
+.stage-note{font-family:var(--font-cond);font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#8d8479;margin-top:0.9rem;text-align:center}
+
+/* wheel */
+.wheel-cover{width:min(340px,78vw);aspect-ratio:1;background:#2a2622;border-radius:3px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,0.55)}
+.wheel-cover.spinning{box-shadow:0 0 0 2px #c0392b,0 18px 60px rgba(192,57,43,0.35)}
+.wheel-label{font-family:var(--font-cond);font-size:0.8rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#b8afa3;margin:1rem 0 0.9rem;min-height:1.2em;text-align:center;max-width:90%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spin-btn{font-family:var(--font-cond);font-size:1rem;font-weight:700;letter-spacing:0.28em;padding:12px 44px;border-radius:40px;border:2px solid #c0392b;background:#c0392b;color:#fff;cursor:pointer;transition:all .15s}
+.spin-btn:hover{background:#d84a3a;border-color:#d84a3a}
+.spin-btn:disabled{opacity:.5;cursor:default}
+.result-card{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--ink);border-radius:0 0 6px 6px;padding:1.25rem 1.4rem;margin-top:1rem}
+.result-card .ri-artist{font-family:var(--font-head);font-size:1.25rem;font-weight:700;line-height:1.2}
+.result-card .ri-title{font-family:var(--font-head);font-style:italic;font-size:1.05rem;color:var(--ink2);margin-top:2px}
+.result-card .ri-meta{font-family:var(--font-cond);font-size:0.72rem;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.result-card .ri-hist{font-family:var(--font-cond);font-size:0.74rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--accent);margin-top:6px}
+.result-card .ri-notes{font-size:0.82rem;color:var(--muted);font-style:italic;margin-top:6px}
+.result-card .ri-actions{display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1rem}
+.result-card a.btn{text-decoration:none;display:inline-block}
+.wheel-hist{display:flex;gap:8px;margin-top:1rem;overflow-x:auto;scrollbar-width:none}
+.wheel-hist::-webkit-scrollbar{display:none}
+.wheel-hist button{flex:0 0 58px;width:58px;height:58px;border:1px solid var(--rule2);border-radius:3px;overflow:hidden;padding:0;cursor:pointer;background:#2a2622}
+.wheel-hist .cph span{font-size:0.45rem}.wheel-hist .cph em{display:none}
+
+/* crate */
+.crate-stage{width:100%;perspective:1100px;perspective-origin:50% 40%;height:clamp(300px,46vw,430px);position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.crate-stage:active{cursor:grabbing}
+.crate-card{position:absolute;left:50%;top:6%;width:var(--cw,300px);height:var(--cw,300px);margin-left:calc(var(--cw,300px) / -2);background:#2a2622;border-radius:2px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.6);transition:transform .38s cubic-bezier(.2,.8,.25,1),opacity .38s;will-change:transform}
+.crate-info{width:100%;max-width:640px;margin-top:0.4rem}
+.crate-info .result-card{margin-top:0.6rem}
+.crate-controls{display:flex;align-items:center;gap:0.7rem;width:100%;max-width:640px;margin-top:0.2rem}
+.crate-controls button{background:transparent;border:1px solid #4a433b;color:#efe9df;width:38px;height:38px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+.crate-controls button:hover{border-color:#c0392b;color:#fff}
+.crate-controls input[type=range]{flex:1;accent-color:#c0392b}
+.letters{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:0.8rem;max-width:640px}
+.letters button{background:transparent;border:none;color:#a89e94;font-family:var(--font-cond);font-size:0.78rem;font-weight:700;width:24px;height:24px;cursor:pointer;border-radius:3px}
+.letters button:hover{background:#c0392b;color:#fff}
+
+/* wall */
+.wall-ctrl{display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)}
+.wall-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--tile,120px),1fr));gap:4px}
+.wall-tile{aspect-ratio:1;padding:0;border:none;background:#2a2622;cursor:pointer;overflow:hidden;position:relative;transition:transform .12s,box-shadow .12s}
+.wall-tile:hover{transform:scale(1.08);z-index:5;box-shadow:0 8px 24px rgba(0,0,0,0.5)}
+.wall-more{text-align:center;padding:1.5rem;font-family:var(--font-cond);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)}
+
+/* detail modal */
+.coll-modal{display:none;position:fixed;inset:0;background:rgba(20,17,15,0.82);z-index:650;align-items:center;justify-content:center;padding:1rem;overflow-y:auto}
+.coll-modal.open{display:flex}
+.coll-modal-box{background:var(--white);max-width:460px;width:100%;border-radius:6px;overflow:hidden;box-shadow:0 12px 60px rgba(0,0,0,0.5);margin:auto}
+.coll-modal-cover{width:100%;aspect-ratio:1;background:#2a2622}
+.coll-modal-box .result-card{margin:0;border:none;border-top:3px solid var(--ink);border-radius:0}
+.coll-progress{height:4px;background:var(--rule);border-radius:2px;overflow:hidden;width:160px;display:inline-block;vertical-align:middle}
+.coll-progress i{display:block;height:100%;background:var(--accent);width:0}
+@media(max-width:600px){.coll-modes .nav-pill{padding:7px 12px}.coll-tools{gap:0.4rem}}
+
+@media(max-width:700px){
+  .masthead{padding:0 1rem}
+  .masthead-top{flex-wrap:wrap}
+  .masthead-right{width:100%;flex-wrap:wrap}
+  .masthead-nav{flex:1 1 100%}
+  .auth-btn{margin-left:auto}
+  .masthead-nav::-webkit-scrollbar{display:none}
+  .masthead-nav .nav-pill{padding:7px 9px;font-size:0.68rem;letter-spacing:0.06em;flex:1 1 auto;text-align:center}
+  .coll-bar .filter-sel{flex:1 1 calc(50% - 0.3rem);min-width:0}
+  .coll-bar .search-input{flex:1 1 100%}
+}
 </style>
 </head>
 <body>
@@ -228,6 +313,7 @@ select option{background:white}
         <button class="nav-pill active" onclick="showSection('feed',this)">The Log</button>
         <button class="nav-pill owner-only" onclick="showSection('log',this)">+ Log Spin</button>
         <button class="nav-pill" onclick="showSection('stats',this)">Stats</button>
+        <button class="nav-pill owner-only" onclick="showSection('collection',this)">Collection</button>
       </nav>
       <button class="auth-btn" id="auth-btn" onclick="handleAuthClick()" style="display:none">Sign In</button>
     </div>
@@ -387,6 +473,103 @@ select option{background:white}
   <div id="stats-content"></div>
 </div>
 
+
+<!-- COLLECTION (owner only) -->
+<div class="section" id="sec-collection">
+  <div class="section-hd">
+    <h1>The Collection</h1>
+    <span class="count" id="coll-count">Loading…</span>
+  </div>
+
+  <div class="coll-bar">
+    <input class="search-input" type="text" id="c-q" placeholder="Search artist, album or label…" oninput="collRender()">
+    <select class="filter-sel" id="c-fmt" onchange="collRender()">
+      <option value="vinyl">Vinyl</option>
+      <option value="other">CD / other</option>
+      <option value="all">All formats</option>
+    </select>
+    <select class="filter-sel" id="c-dec" onchange="collRender()">
+      <option value="">Any decade</option>
+      <option value="old">Before 1960</option>
+      <option value="1960">1960s</option><option value="1970">1970s</option><option value="1980">1980s</option>
+      <option value="1990">1990s</option><option value="2000">2000s</option><option value="2010">2010s</option><option value="2020">2020s</option>
+    </select>
+    <select class="filter-sel" id="c-genre" onchange="collRender()"><option value="">Any genre</option></select>
+    <select class="filter-sel" id="c-spun" onchange="collRender()">
+      <option value="">Spun or not</option>
+      <option value="never">Never logged</option>
+      <option value="spun">Logged at least once</option>
+      <option value="due">Due for a revisit (60+ days)</option>
+    </select>
+    <select class="filter-sel" id="c-sort" onchange="collRender()">
+      <option value="artist">A–Z by artist</option>
+      <option value="year_asc">Oldest first</option>
+      <option value="year_desc">Newest first</option>
+      <option value="added_desc">Recently added</option>
+      <option value="random">Shuffled</option>
+    </select>
+  </div>
+
+  <div class="coll-modes">
+    <button class="nav-pill active" id="cm-wheel" onclick="collSetMode('wheel')">Spin</button>
+    <button class="nav-pill" id="cm-crate" onclick="collSetMode('crate')">Crate</button>
+    <button class="nav-pill" id="cm-wall" onclick="collSetMode('wall')">Wall</button>
+  </div>
+
+  <div id="coll-empty" class="coll-empty" style="display:none">
+    <h2>No collection loaded yet</h2>
+    <p>Choose the CSV you exported from Discogs and it will be added here. After that, covers fill in on their own.</p>
+    <label class="btn btn-primary">Choose Discogs CSV<input type="file" accept=".csv,text/csv" style="display:none" onchange="collImportCSV(event)"></label>
+  </div>
+
+  <div id="coll-main">
+    <!-- SPIN -->
+    <div class="coll-pane" id="cp-wheel">
+      <div class="stage">
+        <div class="wheel-cover" id="wheel-cover"><div class="cph"><span>Set your filters</span><em>then hit spin</em></div></div>
+        <div class="wheel-label" id="wheel-label"></div>
+        <button class="spin-btn" id="spin-btn" onclick="wheelSpin()">SPIN</button>
+        <div class="stage-note" id="wheel-pool"></div>
+      </div>
+      <div id="wheel-result"></div>
+      <div class="wheel-hist" id="wheel-hist"></div>
+    </div>
+
+    <!-- CRATE -->
+    <div class="coll-pane" id="cp-crate" style="display:none">
+      <div class="stage">
+        <div class="crate-stage" id="crate-stage"><div id="crate-cards"></div></div>
+        <div class="crate-controls">
+          <button onclick="crateStep(-1)" aria-label="Previous">‹</button>
+          <input type="range" id="crate-range" min="0" max="0" value="0" oninput="crateGo(+this.value)">
+          <button onclick="crateStep(1)" aria-label="Next">›</button>
+        </div>
+        <div class="letters" id="crate-letters"></div>
+        <div class="stage-note">Swipe, drag, or use the arrow keys</div>
+      </div>
+      <div class="crate-info" id="crate-info"></div>
+    </div>
+
+    <!-- WALL -->
+    <div class="coll-pane" id="cp-wall" style="display:none">
+      <div class="wall-ctrl">Size <input type="range" id="wall-size" min="60" max="240" value="120" oninput="wallSize(this.value)"></div>
+      <div class="wall-grid" id="wall-grid"></div>
+      <div class="wall-more" id="wall-more"></div>
+    </div>
+  </div>
+
+  <div class="coll-tools" id="coll-tools">
+    <label class="btn btn-ghost">Update from CSV<input type="file" accept=".csv,text/csv" style="display:none" onchange="collImportCSV(event)"></label>
+    <button class="btn btn-ghost" id="c-bf-btn" onclick="collToggleBackfill()">Fetch covers</button>
+    <span class="coll-progress"><i id="c-bf-bar"></i></span>
+    <span id="c-bf-status"></span>
+  </div>
+</div>
+
+<div class="coll-modal" id="coll-modal" onclick="if(event.target===this)collCloseDetail()">
+  <div class="coll-modal-box" id="coll-modal-box"></div>
+</div>
+
 </main>
 
 <footer style="max-width:860px;margin:0 auto;padding:0 1.5rem 2rem;text-align:center">
@@ -530,7 +713,8 @@ function setUser(user) {
     btn.classList.remove('signed-in');
     document.querySelectorAll('.owner-only').forEach(el => el.style.display = 'none');
     document.querySelectorAll('.card-actions').forEach(el => el.style.display = 'none');
-    if (document.getElementById('sec-log').classList.contains('active')) {
+    coll = []; collView = []; collById = new Map(); collLoaded = false;
+    if (document.getElementById('sec-log').classList.contains('active') || document.getElementById('sec-collection').classList.contains('active')) {
       showSection('feed', document.querySelector('.nav-pill'));
     }
   }
@@ -653,6 +837,8 @@ function showSection(id, btn) {
   document.querySelectorAll('.nav-pill').forEach(b => b.classList.remove('active'));
   document.getElementById('sec-' + id).classList.add('active');
   if (btn) btn.classList.add('active');
+  document.querySelector('main').classList.toggle('wide', id === 'collection');
+  if (id === 'collection' && !currentUser) { openLogin(); return; }
   if (id === 'log' && !currentUser) { openLogin(); return; }
   if (id === 'log') {
     editId = null;
@@ -660,6 +846,7 @@ function showSection(id, btn) {
     document.getElementById('f-date').value = todayStr();
   }
   if (id === 'stats') renderStats();
+  if (id === 'collection') initCollection();
 }
 
 function updateStats() {
@@ -1393,6 +1580,465 @@ initLogoPress();
 initAuth();
 loadSpins();
 startKeepAlive();
+
+// ═════════════ COLLECTION (owner-only) ═════════════
+var coll = [], collView = [], collById = new Map();
+var collLoaded = false, collLoading = false, collInited = false;
+var collMode = 'wheel', collIdx = 0, wheelBusy = false, wheelHist = [], wheelCur = null;
+var backfillRunning = false, backfillStop = false;
+var collIx = null, collIxKey = -1;
+var $c = id => document.getElementById(id);
+var cSleep = ms => new Promise(r => setTimeout(r, ms));
+
+function cArtist(a) { return (a || '').replace(/\s*\(\d+\)/g, '').trim(); }
+function cNorm(s) { return cArtist(s).toLowerCase().replace(/[^a-z0-9]/g, ''); }
+function cFmtDate(d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+function cDaysAgo(d) { return Math.floor((Date.now() - new Date(d + 'T12:00:00').getTime()) / 864e5); }
+function cGrade(c) {
+  const m = (c || '').match(/\(([^)]+)\)/); const t = m ? m[1] : (c || '');
+  if (t === 'M') return 'M'; if (/NM/.test(t)) return 'NM'; if (t === 'VG+') return 'VG+';
+  if (t === 'VG') return 'VG'; if (t === 'G+') return 'G+'; if (t === 'G') return 'G';
+  if (t === 'F') return 'F'; if (t === 'P') return 'P'; return '';
+}
+
+// ---- spin history lookups ----
+function collSpinIndex() {
+  const byId = new Map(), byName = new Map();
+  const add = (m, k, s) => { if (!k) return; const e = m.get(k) || { n: 0, last: '' }; e.n++; if (s.date_played > e.last) e.last = s.date_played; m.set(k, e); };
+  for (const s of spins) {
+    const id = extractDiscogsId(s.discogs_url);
+    if (id) add(byId, id, s);
+    add(byName, cNorm(s.artist) + '|' + cNorm(s.album), s);
+  }
+  return { byId, byName };
+}
+function collSpinInfo(r) {
+  if (collIxKey !== spins.length) { collIx = collSpinIndex(); collIxKey = spins.length; }
+  return collIx.byId.get(String(r.release_id)) || collIx.byName.get(r.nk) || { n: 0, last: '' };
+}
+
+// ---- covers ----
+function collPh(r) {
+  return `<div class="cph" style="background:hsl(${r.release_id % 360} 22% 20%)"><span>${esc(r.a)}</span><em>${esc(r.title)}</em></div>`;
+}
+function collCover(r, big) {
+  const src = big ? (r.cover_url || r.cover_thumb) : (r.cover_thumb || r.cover_url);
+  if (!src) return collPh(r);
+  return `<img class="cimg" src="${esc(src)}" alt="" loading="lazy" data-i="${r.release_id}" onerror="collImgFail(this)">`;
+}
+function collImgFail(img) {
+  const r = collById.get(String(img.dataset.i));
+  if (r) img.outerHTML = collPh(r);
+}
+
+// ---- loading ----
+var collLoadP = null;
+function loadCollection(force) {
+  if (collLoadP) return collLoadP;
+  if (collLoaded && !force) return Promise.resolve();
+  collLoadP = loadCollectionNow().finally(() => { collLoadP = null; });
+  return collLoadP;
+}
+async function loadCollectionNow() {
+  collLoading = true;
+  $c('coll-count').textContent = 'Loading…';
+  const cols = 'release_id,artist,title,label,format,released,copies,date_added,media_cond,notes,genre,styles,cover_thumb,cover_url,cover_checked';
+  let all = [], from = 0, attempts = 0;
+  while (true) {
+    const { data, error } = await db.from('collection').select(cols)
+      .order('artist', { ascending: true }).order('release_id', { ascending: true })
+      .range(from, from + 999);
+    if (error) {
+      if (++attempts <= 4) { $c('coll-count').textContent = `Warming up… (${attempts}/4)`; await cSleep(1500); continue; }
+      $c('coll-count').textContent = 'Could not load'; showToast('Could not load collection'); console.error(error);
+      collLoading = false; return;
+    }
+    attempts = 0;
+    all = all.concat(data);
+    if (data.length < 1000) break;
+    from += 1000;
+  }
+  coll = all.map(r => {
+    r.a = cArtist(r.artist);
+    r.yr = parseInt(r.released, 10) || 0;
+    r.nonvinyl = /CD|Blu-ray|DVD|Cassette/i.test(r.format || '');
+    r.nk = cNorm(r.artist) + '|' + cNorm(r.title);
+    r.hay = (r.a + ' ' + (r.title || '') + ' ' + (r.label || '')).toLowerCase();
+    return r;
+  });
+  collById = new Map(coll.map(r => [String(r.release_id), r]));
+  collLoaded = true; collLoading = false;
+  collBuildGenres();
+}
+
+function collBuildGenres() {
+  const sel = $c('c-genre'), keep = sel.value, cnt = new Map();
+  for (const r of coll) {
+    if (r.genre) cnt.set(r.genre, (cnt.get(r.genre) || 0) + 1);
+    (r.styles || '').split(', ').filter(Boolean).forEach(s => cnt.set(s, (cnt.get(s) || 0) + 1));
+  }
+  const top = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 70);
+  sel.innerHTML = '<option value="">Any genre</option>' + top.map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${n})</option>`).join('');
+  sel.value = keep;
+}
+
+// ---- filtering ----
+function collApply() {
+  const q = $c('c-q').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const fmt = $c('c-fmt').value, dec = $c('c-dec').value, gen = $c('c-genre').value, spun = $c('c-spun').value, sort = $c('c-sort').value;
+  let a = coll.filter(r => {
+    if (fmt === 'vinyl' && r.nonvinyl) return false;
+    if (fmt === 'other' && !r.nonvinyl) return false;
+    if (dec) { if (dec === 'old') { if (!(r.yr && r.yr < 1960)) return false; } else if (!(r.yr >= +dec && r.yr < +dec + 10)) return false; }
+    if (gen && !(r.genre === gen || (r.styles || '').split(', ').includes(gen))) return false;
+    if (q.length && !q.every(w => r.hay.includes(w))) return false;
+    if (spun) {
+      const si = collSpinInfo(r);
+      if (spun === 'never' && si.n) return false;
+      if (spun === 'spun' && !si.n) return false;
+      if (spun === 'due' && !(si.n && cDaysAgo(si.last) >= 60)) return false;
+    }
+    return true;
+  });
+  if (sort === 'year_asc') a.sort((x, y) => (x.yr || 9999) - (y.yr || 9999) || x.a.localeCompare(y.a));
+  else if (sort === 'year_desc') a.sort((x, y) => y.yr - x.yr || x.a.localeCompare(y.a));
+  else if (sort === 'added_desc') a.sort((x, y) => (y.date_added || '').localeCompare(x.date_added || ''));
+  else if (sort === 'random') { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } }
+  else a.sort((x, y) => x.a.localeCompare(y.a, 'en', { sensitivity: 'base' }) || x.yr - y.yr);
+  collView = a;
+}
+
+var collRenderTimer = null;
+function collRender() {
+  clearTimeout(collRenderTimer);
+  collRenderTimer = setTimeout(collRenderNow, 120);
+}
+function collRenderNow() {
+  if (!collLoaded) return;
+  collApply();
+  const has = coll.length > 0;
+  $c('coll-empty').style.display = has ? 'none' : 'block';
+  $c('coll-main').style.display = has ? 'block' : 'none';
+  const withCov = coll.filter(r => r.cover_thumb || r.cover_url).length;
+  $c('coll-count').textContent = has ? `${collView.length.toLocaleString()} of ${coll.length.toLocaleString()} records` : '';
+  collUpdateBackfillStatus(withCov);
+  if (collMode === 'wheel') wheelRefresh();
+  else if (collMode === 'crate') crateRender();
+  else wallRender();
+}
+
+function collSetMode(m) {
+  collMode = m;
+  ['wheel', 'crate', 'wall'].forEach(k => {
+    $c('cp-' + k).style.display = k === m ? 'block' : 'none';
+    $c('cm-' + k).classList.toggle('active', k === m);
+  });
+  collRenderNow();
+}
+
+// ---- shared info card ----
+function collInfoHtml(r) {
+  const si = collSpinInfo(r);
+  const meta = [r.released && r.released !== '0' ? r.released : '', cArtist(r.label), r.genre].filter(Boolean).join(' · ');
+  const fmtLine = [r.format, r.copies > 1 ? `${r.copies} copies` : '', r.media_cond ? 'Media ' + (cGrade(r.media_cond) || r.media_cond) : ''].filter(Boolean).join(' · ');
+  const hist = si.n ? `Spun ${si.n}× — last ${cFmtDate(si.last)}` : 'Not logged yet';
+  return `<div class="result-card">
+    <div class="ri-artist">${esc(r.a)}</div>
+    <div class="ri-title">${esc(r.title)}</div>
+    <div class="ri-meta">${esc(meta)}</div>
+    ${fmtLine ? `<div class="ri-meta">${esc(fmtLine)}</div>` : ''}
+    <div class="ri-hist">${esc(hist)}</div>
+    ${r.notes ? `<div class="ri-notes">${esc(r.notes)}</div>` : ''}
+    <div class="ri-actions">
+      <button class="btn btn-primary" onclick="collLog(${r.release_id})">Log this spin →</button>
+      <a class="btn btn-ghost" href="https://www.discogs.com/release/${r.release_id}" target="_blank" rel="noopener">Discogs</a>
+    </div></div>`;
+}
+
+// ---- log this spin → existing form ----
+function collLog(id) {
+  const r = collById.get(String(id)); if (!r) return;
+  collCloseDetail();
+  const btn = [...document.querySelectorAll('.nav-pill')].find(b => (b.getAttribute('onclick') || '').includes("'log'"));
+  showSection('log', btn);
+  clearForm();
+  const cover = r.cover_url || r.cover_thumb || '';
+  const yr = r.released && r.released !== '0' ? r.released : '';
+  fillFromDiscogs({ artist: r.a, album: r.title, year: yr, label: cArtist(r.label), genre: r.genre || '', cover, url: `https://www.discogs.com/release/${r.release_id}` });
+  const g = cGrade(r.media_cond);
+  if (g) $c('f-grade').value = g;
+  showDiscogsPreview({ artist: r.a, album: r.title, year: yr, label: cArtist(r.label), genre: r.genre, cover, releaseId: String(r.release_id) });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ---- detail modal (wall) ----
+function collDetail(id) {
+  const r = collById.get(String(id)); if (!r) return;
+  $c('coll-modal-box').innerHTML = `<div class="coll-modal-cover">${collCover(r, true)}</div>${collInfoHtml(r)}`;
+  $c('coll-modal').classList.add('open');
+}
+function collCloseDetail() { $c('coll-modal').classList.remove('open'); }
+
+// ═══ SPIN ═══
+function wheelRefresh() {
+  const n = collView.length;
+  $c('wheel-pool').textContent = n ? `${n.toLocaleString()} record${n === 1 ? '' : 's'} in the pool` : 'Nothing matches those filters';
+  $c('spin-btn').disabled = !n || wheelBusy;
+}
+async function wheelSpin() {
+  if (wheelBusy || !collView.length) return;
+  wheelBusy = true; $c('spin-btn').disabled = true;
+  const pool = collView, final = pool[Math.floor(Math.random() * pool.length)];
+  const cov = $c('wheel-cover'), lab = $c('wheel-label'), ticks = 24;
+  cov.classList.add('spinning'); $c('wheel-result').innerHTML = '';
+  for (let i = 0; i < ticks; i++) {
+    const r = i === ticks - 1 ? final : pool[Math.floor(Math.random() * pool.length)];
+    cov.innerHTML = collCover(r, false);
+    lab.textContent = r.a + ' — ' + r.title;
+    await cSleep(55 + Math.pow(i / ticks, 3) * 430);
+  }
+  cov.classList.remove('spinning');
+  wheelShow(final, true);
+  wheelBusy = false; $c('spin-btn').disabled = false;
+}
+function wheelShow(r, push) {
+  wheelCur = r;
+  $c('wheel-cover').innerHTML = collCover(r, true);
+  $c('wheel-label').textContent = '';
+  $c('wheel-result').innerHTML = collInfoHtml(r);
+  if (push) { wheelHist = [r, ...wheelHist.filter(x => x !== r)].slice(0, 12); }
+  $c('wheel-hist').innerHTML = wheelHist.map(h => `<button title="${esc(h.a + ' — ' + h.title)}" onclick="wheelShow(collById.get('${h.release_id}'))">${collCover(h, false)}</button>`).join('');
+}
+
+// ═══ CRATE ═══
+var crateNodes = new Map();
+function crateRender() {
+  const n = collView.length;
+  collIdx = Math.max(0, Math.min(collIdx, n - 1));
+  crateNodes.forEach(nd => nd.remove()); crateNodes.clear();
+  $c('crate-range').max = Math.max(0, n - 1);
+  if (!$c('crate-letters').children.length) {
+    $c('crate-letters').innerHTML = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l => `<button onclick="crateLetter('${l}')">${l}</button>`).join('');
+  }
+  crateLayout();
+}
+function crateLayout() {
+  const stage = $c('crate-stage'), wrap = $c('crate-cards'), n = collView.length;
+  if (!n) { wrap.innerHTML = ''; $c('crate-info').innerHTML = '<div class="result-card">Nothing matches those filters.</div>'; return; }
+  const cw = Math.max(170, Math.min(330, (stage.clientWidth || 600) * 0.52));
+  stage.style.setProperty('--cw', cw + 'px');
+  const W = 6, want = new Set();
+  for (let o = -W; o <= W; o++) {
+    const i = collIdx + o; if (i < 0 || i >= n) continue;
+    want.add(i);
+    let nd = crateNodes.get(i);
+    if (!nd) { nd = document.createElement('div'); nd.className = 'crate-card'; nd.innerHTML = collCover(collView[i], true); nd.dataset.i = i; wrap.appendChild(nd); crateNodes.set(i, nd); }
+    const s = Math.sign(o), a = Math.abs(o);
+    const x = o === 0 ? 0 : s * (cw * 0.62 + (a - 1) * cw * 0.2);
+    const z = o === 0 ? 0 : -(80 + a * 70);
+    const ry = o === 0 ? 0 : -s * 52;
+    nd.style.transform = `translateX(${x}px) translateZ(${z}px) rotateY(${ry}deg)`;
+    nd.style.opacity = o === 0 ? 1 : Math.max(0.15, 0.95 - a * 0.14);
+    nd.style.zIndex = 100 - a;
+  }
+  for (const [i, nd] of crateNodes) if (!want.has(i)) { nd.remove(); crateNodes.delete(i); }
+  $c('crate-range').value = collIdx;
+  $c('crate-info').innerHTML = collInfoHtml(collView[collIdx]);
+}
+function crateGo(i) { if (!collView.length) return; collIdx = Math.max(0, Math.min(collView.length - 1, i)); crateLayout(); }
+function crateStep(d) { crateGo(collIdx + d); }
+function crateLetter(l) {
+  const i = collView.findIndex(r => { const c = (r.a[0] || '').toUpperCase(); return l === '#' ? !/[A-Z]/.test(c) : c === l; });
+  if (i >= 0) crateGo(i);
+}
+
+// ═══ WALL ═══
+var wallShown = 0, wallObs = null;
+function wallRender() {
+  $c('wall-grid').innerHTML = ''; wallShown = 0; wallMore();
+  if (!wallObs) {
+    wallObs = new IntersectionObserver(es => { if (es[0].isIntersecting && collMode === 'wall') wallMore(); }, { rootMargin: '600px' });
+    wallObs.observe($c('wall-more'));
+  }
+}
+function wallMore() {
+  const g = $c('wall-grid'), end = Math.min(collView.length, wallShown + 200);
+  if (wallShown >= end) { $c('wall-more').textContent = collView.length ? '' : 'Nothing matches those filters'; return; }
+  let html = '';
+  for (let i = wallShown; i < end; i++) {
+    const r = collView[i];
+    html += `<button class="wall-tile" title="${esc(r.a + ' — ' + r.title)}" onclick="collDetail(${r.release_id})">${collCover(r, false)}</button>`;
+  }
+  g.insertAdjacentHTML('beforeend', html); wallShown = end;
+  $c('wall-more').textContent = wallShown < collView.length ? 'Loading more…' : `${collView.length.toLocaleString()} records`;
+}
+function wallSize(v) { $c('wall-grid').style.setProperty('--tile', v + 'px'); }
+
+// ═══ CSV IMPORT ═══
+function parseCSV(text) {
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+    else if (c !== '\r') f += c;
+  }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  return rows;
+}
+async function collImportCSV(ev) {
+  const file = ev.target.files[0]; ev.target.value = '';
+  if (!file) return;
+  if (!currentUser) { openLogin(); return; }
+  const st = $c('c-bf-status'); st.textContent = 'Reading CSV…';
+  const rows = parseCSV(await file.text());
+  const hdr = (rows[0] || []).map(h => h.trim()), ix = n => hdr.indexOf(n);
+  if (ix('release_id') < 0 || ix('Artist') < 0 || ix('Title') < 0) { st.textContent = ''; showToast("That doesn't look like a Discogs export"); return; }
+  const get = (r, n) => { const k = ix(n); return k < 0 ? null : ((r[k] || '').trim() || null); };
+  const map = new Map();
+  for (let i = 1; i < rows.length; i++) {
+    const r = rows[i], id = get(r, 'release_id');
+    if (!id || !/^\d+$/.test(id)) continue;
+    const e = map.get(id); if (e) { e.copies++; continue; }
+    const da = get(r, 'Date Added');
+    map.set(id, {
+      release_id: +id, artist: get(r, 'Artist'), title: get(r, 'Title'), label: get(r, 'Label'), catalog_no: get(r, 'Catalog#'),
+      format: get(r, 'Format'), released: get(r, 'Released'), copies: 1,
+      date_added: da ? da.replace(' ', 'T') + 'Z' : null,
+      media_cond: get(r, 'Collection Media Condition'), sleeve_cond: get(r, 'Collection Sleeve Condition'), notes: get(r, 'Collection Notes'),
+    });
+  }
+  const list = [...map.values()];
+  if (!list.length) { st.textContent = ''; showToast('No records found in that file'); return; }
+
+  await loadCollection(true);
+  const have = new Set(coll.map(r => String(r.release_id)));
+  const added = list.filter(r => !have.has(String(r.release_id))).length;
+  const removed = coll.filter(r => !map.has(String(r.release_id)));
+
+  for (let i = 0; i < list.length; i += 400) {
+    st.textContent = `Saving ${Math.min(i + 400, list.length).toLocaleString()} of ${list.length.toLocaleString()}…`;
+    const { error } = await db.from('collection').upsert(list.slice(i, i + 400), { onConflict: 'release_id' });
+    if (error) { st.textContent = ''; showToast('Save failed — ' + (error.message || 'see console')); console.error(error); return; }
+  }
+  let del = 0;
+  if (removed.length && confirm(`${removed.length} record${removed.length === 1 ? ' is' : 's are'} no longer in your Discogs export. Remove ${removed.length === 1 ? 'it' : 'them'} from the Collection tab too?`)) {
+    const ids = removed.map(r => r.release_id);
+    for (let i = 0; i < ids.length; i += 200) {
+      const { error } = await db.from('collection').delete().in('release_id', ids.slice(i, i + 200));
+      if (error) { console.error(error); break; }
+      del += Math.min(200, ids.length - i);
+    }
+  }
+  await loadCollection(true);
+  collRenderNow();
+  showToast(`Collection updated — ${added} added${del ? `, ${del} removed` : ''}`);
+}
+
+// ═══ COVER BACKFILL ═══
+function collUpdateBackfillStatus(withCov) {
+  if (backfillRunning) return;
+  const left = coll.filter(r => !r.cover_checked).length;
+  const pct = coll.length ? Math.round(100 * (coll.length - left) / coll.length) : 0;
+  $c('c-bf-bar').style.width = pct + '%';
+  $c('c-bf-btn').textContent = left ? 'Fetch covers' : 'Covers complete';
+  $c('c-bf-btn').disabled = !left;
+  $c('c-bf-status').textContent = coll.length ? (left ? `${(coll.length - left).toLocaleString()} of ${coll.length.toLocaleString()} checked` : `${withCov.toLocaleString()} covers found`) : '';
+}
+async function collToggleBackfill() {
+  if (backfillRunning) { backfillStop = true; $c('c-bf-btn').textContent = 'Stopping…'; return; }
+  if (!currentUser) { openLogin(); return; }
+  const queue = collView.filter(r => !r.cover_checked);
+  if (!queue.length) { showToast('Everything in view already has covers checked'); return; }
+  for (let i = queue.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [queue[i], queue[j]] = [queue[j], queue[i]]; }
+  backfillRunning = true; backfillStop = false;
+  const btn = $c('c-bf-btn'), st = $c('c-bf-status'), bar = $c('c-bf-bar');
+  btn.textContent = 'Stop'; btn.disabled = false;
+  let pending = [], done = 0, failedFlush = false;
+  const total = coll.length, startChecked = coll.filter(r => r.cover_checked).length;
+  const flush = async () => {
+    if (!pending.length) return true;
+    const { error } = await db.from('collection').upsert(pending, { onConflict: 'release_id' });
+    if (error) { console.error(error); showToast('Could not save covers — ' + (error.message || '')); return false; }
+    pending = []; return true;
+  };
+  for (const r of queue) {
+    if (backfillStop) break;
+    let d = null, status = 0;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try {
+        const res = await fetch(`https://api.discogs.com/releases/${r.release_id}`, { headers: DISCOGS_HEADERS });
+        status = res.status;
+        if (res.status === 429) { st.textContent = 'Discogs asked us to slow down — waiting…'; await cSleep(20000); continue; }
+        if (res.ok) d = await res.json();
+        break;
+      } catch (e) { await cSleep(3000); }
+    }
+    if (status === 429 || (status !== 200 && status !== 404 && status !== 0 && !d)) { /* leave unchecked, try later */ }
+    else if (status === 0) { /* network trouble — leave unchecked */ }
+    else {
+      const img = d && (d.images || [])[0];
+      r.genre = d && d.genres ? d.genres[0] : null;
+      r.styles = d && d.styles ? d.styles.join(', ') : null;
+      r.cover_thumb = img ? (img.uri150 || null) : null;
+      r.cover_url = img ? (img.uri || img.resource_url || null) : null;
+      r.cover_checked = true;
+      pending.push({ release_id: r.release_id, genre: r.genre, styles: r.styles, cover_thumb: r.cover_thumb, cover_url: r.cover_url, cover_checked: true });
+    }
+    done++;
+    if (pending.length >= 25) { if (!(await flush())) { failedFlush = true; break; } collBuildGenres(); }
+    const left = queue.length - done, mins = Math.ceil(left * 1.15 / 60);
+    bar.style.width = Math.round(100 * (startChecked + done) / total) + '%';
+    st.textContent = `Fetching… ${(startChecked + done).toLocaleString()} of ${total.toLocaleString()} · about ${mins >= 60 ? Math.floor(mins / 60) + ' h ' + (mins % 60) + ' min' : mins + ' min'} left — keep this tab open and in front`;
+    await cSleep(1150);
+  }
+  if (!failedFlush) await flush();
+  backfillRunning = false; backfillStop = false;
+  collBuildGenres(); collRenderNow();
+  showToast(failedFlush ? 'Cover fetch stopped' : 'Covers saved');
+}
+
+// ═══ INIT / EVENTS ═══
+async function initCollection() {
+  if (!collInited) {
+    collInited = true;
+    const stage = $c('crate-stage');
+    let sx = 0, acc = 0, dragging = false, moved = 0;
+    stage.addEventListener('pointerdown', e => { dragging = true; sx = e.clientX; acc = 0; moved = 0; });
+    window.addEventListener('pointermove', e => {
+      if (!dragging) return;
+      const dx = e.clientX - sx; sx = e.clientX; acc += dx; moved += Math.abs(dx);
+      const thr = Math.max(40, stage.clientWidth * 0.07);
+      while (acc >= thr) { crateStep(-1); acc -= thr; }
+      while (acc <= -thr) { crateStep(1); acc += thr; }
+    });
+    window.addEventListener('pointerup', () => { dragging = false; });
+    stage.addEventListener('click', e => {
+      if (moved > 6) return;
+      const nd = e.target.closest('.crate-card'); if (nd) crateGo(+nd.dataset.i);
+    });
+    let wt = 0;
+    stage.addEventListener('wheel', e => {
+      e.preventDefault();
+      const now = Date.now(); if (now - wt < 90) return; wt = now;
+      crateStep((Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) > 0 ? 1 : -1);
+    }, { passive: false });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') collCloseDetail();
+      if (!$c('sec-collection').classList.contains('active') || collMode !== 'crate') return;
+      if (/INPUT|SELECT|TEXTAREA/.test((document.activeElement || {}).tagName || '') && document.activeElement.type !== 'range') return;
+      if (e.key === 'ArrowRight') { crateStep(1); e.preventDefault(); }
+      if (e.key === 'ArrowLeft') { crateStep(-1); e.preventDefault(); }
+    });
+    window.addEventListener('resize', () => { if (collMode === 'crate' && $c('sec-collection').classList.contains('active')) crateLayout(); });
+  }
+  if (!collLoaded) await loadCollection();
+  collRenderNow();
+}
+
 </script>
 </body>
 </html>
