@@ -298,6 +298,64 @@ main.wide{max-width:1280px}
   .coll-bar .filter-sel{flex:1 1 calc(50% - 0.3rem);min-width:0}
   .coll-bar .search-input{flex:1 1 100%}
 }
+
+/* ── collection upgrades ── */
+.coll-vibes,.coll-chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 0.6rem}
+.chip{font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:5px 12px;border:1px solid var(--rule2);border-radius:20px;background:var(--white);color:var(--muted);cursor:pointer;transition:all .12s}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.vibe{border-color:#c0392b;color:#c0392b}
+.chip.vibe.on{background:#c0392b;border-color:#c0392b;color:#fff}
+.coll-hint{font-family:var(--font-cond);font-size:0.68rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted2);margin:0 0 0.8rem;min-height:1em}
+.deal-row{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:1rem}
+.deal-btn{font-family:var(--font-cond);font-size:0.78rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;padding:9px 20px;border-radius:40px;border:1px solid #6b6359;background:transparent;color:#efe9df;cursor:pointer}
+.deal-btn:hover{border-color:#c0392b;color:#fff}
+.deal-lab{font-family:var(--font-cond);font-size:0.78rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;padding:8px 12px;border-radius:40px;border:1px solid #4a433b;background:#1d1916;color:#efe9df;width:150px;outline:none;text-align:center}
+.deal-card{background:var(--white);border:1px solid var(--rule);border-top:3px solid #c0392b;border-radius:0 0 6px 6px;padding:1.1rem 1.2rem 1.2rem;margin-top:1rem}
+.deal-hd{font-family:var(--font-head);font-size:1.15rem;font-weight:700;margin-bottom:0.8rem}
+.deal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.deal-item{background:none;border:none;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit;min-width:0}
+.deal-item .dc{aspect-ratio:1;background:#2a2622;border-radius:2px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,0.25);transition:transform .12s}
+.deal-item:hover .dc{transform:translateY(-3px)}
+.deal-item b{display:block;font-family:var(--font-head);font-size:0.82rem;line-height:1.2;margin-top:7px;overflow-wrap:anywhere}
+.deal-item i{display:block;font-size:0.76rem;color:var(--ink2);line-height:1.2;margin-top:2px;overflow-wrap:anywhere}
+.deal-item span{display:block;font-family:var(--font-cond);font-size:0.66rem;font-weight:600;letter-spacing:0.06em;color:var(--muted);margin-top:2px}
+.deal-actions{display:flex;gap:0.6rem;margin-top:1rem;flex-wrap:wrap}
+.deal-actions .btn{padding:8px 16px;font-size:0.7rem}
+@media(max-width:640px){.deal-grid{grid-template-columns:repeat(2,1fr)}}
+.ri-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-family:var(--font-cond);font-size:0.74rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
+.ri-links a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+.ri-links a:hover{border-bottom-color:var(--accent)}
+.ri-loc{display:flex;align-items:center;gap:8px;margin-top:10px;font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)}
+.ri-loc .filter-sel{padding:5px 8px;font-size:0.7rem}
+.ri-more{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center;font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)}
+.ri-tl{margin-top:0.6rem;font-size:0.82rem;color:var(--ink2)}
+.ri-tl h4{font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin:0.8rem 0 0.3rem}
+.ri-tl .tr{display:flex;gap:10px;padding:3px 0;border-bottom:1px solid var(--rule)}
+.ri-tl .tr .tp{flex:0 0 34px;color:var(--muted);font-family:var(--font-cond);font-weight:700}
+.ri-tl .tr .tt{flex:1}
+.ri-tl .tr .td{color:var(--muted)}
+.ri-tl .tsub{font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);padding-top:6px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.scard{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--ink);border-radius:0 0 6px 6px;padding:1rem 1.2rem}
+.scard h3{font-family:var(--font-cond);font-size:0.74rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.7rem}
+.sbar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:0.8rem}
+.sbar .sb-l{flex:0 0 118px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sbar .sb-t{flex:1;height:10px;background:var(--off);border-radius:2px;overflow:hidden}
+.sbar .sb-t i{display:block;height:100%;background:var(--accent)}
+.sbar .sb-n{flex:0 0 44px;text-align:right;font-family:var(--font-cond);font-weight:700;color:var(--muted)}
+.sbig{font-family:var(--font-head);font-size:2rem;font-weight:700;line-height:1}
+.stats-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:0.9rem;font-family:var(--font-cond);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);flex-wrap:wrap;gap:8px}
+.stats-top label{cursor:pointer}
+
+/* layout fixes: beat the global select/input width:100% */
+.coll-bar select.filter-sel,.coll-tools select.filter-sel,.ri-loc select.filter-sel{width:auto}
+.coll-bar .search-input{flex:1 1 220px}
+.deal-row input.deal-lab{width:150px;padding:8px 12px;background:#1d1916;color:#efe9df;border:1px solid #4a433b;border-radius:40px}
+.deal-row input.deal-lab:focus{border-color:#c0392b}
+#cp-stats{margin-bottom:1.4rem}
+.coll-tools{margin-top:1.2rem}
+@media(max-width:700px){.coll-bar select.filter-sel{width:auto;flex:1 1 calc(50% - 0.3rem)}.coll-bar .search-input{flex:1 1 100%}.coll-tools select.filter-sel{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -501,6 +559,14 @@ main.wide{max-width:1280px}
       <option value="spun">Logged at least once</option>
       <option value="due">Due for a revisit (60+ days)</option>
     </select>
+    <select class="filter-sel" id="c-loc" onchange="collRender()">
+      <option value="">Any room</option>
+      <option value="ready">Ready to play (not basement)</option>
+      <option value="record_room">Record room</option>
+      <option value="attic">Attic</option>
+      <option value="basement">Basement</option>
+      <option value="unset">Not tagged yet</option>
+    </select>
     <select class="filter-sel" id="c-sort" onchange="collRender()">
       <option value="artist">A–Z by artist</option>
       <option value="year_asc">Oldest first</option>
@@ -510,10 +576,15 @@ main.wide{max-width:1280px}
     </select>
   </div>
 
+  <div class="coll-vibes" id="coll-vibes"></div>
+  <div class="coll-chips" id="coll-chips"></div>
+  <div class="coll-hint" id="coll-hint"></div>
+
   <div class="coll-modes">
     <button class="nav-pill active" id="cm-wheel" onclick="collSetMode('wheel')">Spin</button>
     <button class="nav-pill" id="cm-crate" onclick="collSetMode('crate')">Crate</button>
     <button class="nav-pill" id="cm-wall" onclick="collSetMode('wall')">Wall</button>
+    <button class="nav-pill" id="cm-stats" onclick="collSetMode('stats')">Stats</button>
   </div>
 
   <div id="coll-empty" class="coll-empty" style="display:none">
@@ -529,8 +600,13 @@ main.wide{max-width:1280px}
         <div class="wheel-cover" id="wheel-cover"><div class="cph"><span>Set your filters</span><em>then hit spin</em></div></div>
         <div class="wheel-label" id="wheel-label"></div>
         <button class="spin-btn" id="spin-btn" onclick="wheelSpin()">SPIN</button>
+        <div class="deal-row">
+          <button class="deal-btn" onclick="collDeal()">Deal 5</button>
+          <input class="deal-lab" id="deal-label" type="text" placeholder="Day label" maxlength="40" autocomplete="off">
+        </div>
         <div class="stage-note" id="wheel-pool"></div>
       </div>
+      <div id="deal-out"></div>
       <div id="wheel-result"></div>
       <div class="wheel-hist" id="wheel-hist"></div>
     </div>
@@ -556,6 +632,12 @@ main.wide{max-width:1280px}
       <div class="wall-grid" id="wall-grid"></div>
       <div class="wall-more" id="wall-more"></div>
     </div>
+
+    <!-- STATS -->
+    <div class="coll-pane" id="cp-stats" style="display:none">
+      <div class="stats-top"><span>Based on whatever the filters above are showing</span><label><input type="checkbox" id="stats-nums" onchange="collStatsRender()"> Show numbers</label></div>
+      <div class="sgrid" id="stats-grid"></div>
+    </div>
   </div>
 
   <div class="coll-tools" id="coll-tools">
@@ -563,6 +645,13 @@ main.wide{max-width:1280px}
     <button class="btn btn-ghost" id="c-bf-btn" onclick="collToggleBackfill()">Fetch covers</button>
     <span class="coll-progress"><i id="c-bf-bar"></i></span>
     <span id="c-bf-status"></span>
+    <select class="filter-sel" id="c-bulk" onchange="collBulkLoc(this)">
+      <option value="">Tag everything in view…</option>
+      <option value="record_room">→ Record room</option>
+      <option value="attic">→ Attic</option>
+      <option value="basement">→ Basement</option>
+      <option value="clear">→ Clear tags</option>
+    </select>
   </div>
 </div>
 
@@ -1587,6 +1676,15 @@ var collLoaded = false, collLoading = false, collInited = false;
 var collMode = 'wheel', collIdx = 0, wheelBusy = false, wheelHist = [], wheelCur = null;
 var backfillRunning = false, backfillStop = false;
 var collIx = null, collIxKey = -1;
+var collArt = new Map(), collLab = new Map(), collChips = new Set(), collChipList = [], collVibe = '', collTL = new Map();
+var COLL_LOCS = { record_room: 'Record room', attic: 'Attic', basement: 'Basement' };
+var COLL_VIBES = [
+  { k: 'loud', n: 'Loud for the record room', tip: 'Hard rock, metal, punk, glam, southern, garage', re: /hard rock|heavy metal|punk|thrash|stoner|garage|speed metal|glam|southern rock|power pop|blues rock|arena rock/ },
+  { k: 'deep', n: 'Deep cut', tip: 'Rock you have never logged, from artists you only own a record or two of', re: null },
+  { k: 'trippy', n: 'Trippy', tip: 'Psychedelic, prog, krautrock, space rock, art rock', re: /psychedelic|prog|krautrock|space rock|art rock|acid|experimental/ },
+  { k: 'late', n: 'Late night', tip: 'Jazz, soul, blues, funk, folk, ambient', re: /jazz|soul|blues|ambient|folk|easy listening|downtempo|bossa|smooth|funk/ },
+  { k: 'attic', n: 'Attic Sunday', tip: 'Soft rock, folk rock, country rock, singer-songwriter', re: /soft rock|folk rock|country rock|singer|acoustic|pop rock|yacht|mellow|americana|country/ },
+];
 var $c = id => document.getElementById(id);
 var cSleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -1642,7 +1740,7 @@ function loadCollection(force) {
 async function loadCollectionNow() {
   collLoading = true;
   $c('coll-count').textContent = 'Loading…';
-  const cols = 'release_id,artist,title,label,format,released,copies,date_added,media_cond,notes,genre,styles,cover_thumb,cover_url,cover_checked';
+  const cols = 'release_id,artist,title,label,format,released,copies,date_added,media_cond,notes,genre,styles,cover_thumb,cover_url,cover_checked,location';
   let all = [], from = 0, attempts = 0;
   while (true) {
     const { data, error } = await db.from('collection').select(cols)
@@ -1667,6 +1765,12 @@ async function loadCollectionNow() {
     return r;
   });
   collById = new Map(coll.map(r => [String(r.release_id), r]));
+  collArt = new Map(); collLab = new Map();
+  for (const r of coll) {
+    const ka = cNorm(r.artist), kl = cNorm(r.label);
+    if (ka) { if (!collArt.has(ka)) collArt.set(ka, []); collArt.get(ka).push(r); }
+    if (kl) { if (!collLab.has(kl)) collLab.set(kl, []); collLab.get(kl).push(r); }
+  }
   collLoaded = true; collLoading = false;
   collBuildGenres();
 }
@@ -1678,15 +1782,41 @@ function collBuildGenres() {
     (r.styles || '').split(', ').filter(Boolean).forEach(s => cnt.set(s, (cnt.get(s) || 0) + 1));
   }
   const top = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 70);
-  sel.innerHTML = '<option value="">Any genre</option>' + top.map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${n})</option>`).join('');
+  sel.innerHTML = '<option value="">Any genre</option>' + top.map(([g, n]) => `<option value="${esc(g)}">${esc(g)}</option>`).join('');
   sel.value = keep;
+  collChipList = top.slice(0, 20).map(x => x[0]);
+  collBuildChips();
 }
+function collBuildChips() {
+  const el = $c('coll-chips'); if (!el) return;
+  el.innerHTML = collChipList.map(g => `<button class="chip${collChips.has(g) ? ' on' : ''}" data-g="${esc(g)}" onclick="collToggleChip(this.dataset.g)">${esc(g)}</button>`).join('');
+}
+function collBuildVibes() {
+  $c('coll-vibes').innerHTML = COLL_VIBES.map(v => `<button class="chip vibe${collVibe === v.k ? ' on' : ''}" onclick="collSetVibe('${v.k}')" title="${esc(v.tip)}">${esc(v.n)}</button>`).join('');
+}
+function collToggleChip(g) { if (collChips.has(g)) collChips.delete(g); else collChips.add(g); collBuildChips(); collRenderNow(); }
+function collSetVibe(k) { collVibe = collVibe === k ? '' : k; collBuildVibes(); collRenderNow(); }
 
 // ---- filtering ----
 function collApply() {
   const q = $c('c-q').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const fmt = $c('c-fmt').value, dec = $c('c-dec').value, gen = $c('c-genre').value, spun = $c('c-spun').value, sort = $c('c-sort').value;
+  const fmt = $c('c-fmt').value, dec = $c('c-dec').value, gen = $c('c-genre').value, spun = $c('c-spun').value, sort = $c('c-sort').value, loc = $c('c-loc').value;
+  const vibe = COLL_VIBES.find(v => v.k === collVibe), chips = collChips;
   let a = coll.filter(r => {
+    if (loc) {
+      if (loc === 'ready' && r.location === 'basement') return false;
+      if (loc === 'unset' && r.location) return false;
+      if (COLL_LOCS[loc] && r.location !== loc) return false;
+    }
+    if (chips.size || vibe) {
+      const gs = ((r.genre || '') + ', ' + (r.styles || '')).toLowerCase();
+      if (chips.size) { let ok = false; for (const c of chips) { if (gs.includes(c.toLowerCase())) { ok = true; break; } } if (!ok) return false; }
+      if (vibe && vibe.re && !vibe.re.test(gs)) return false;
+    }
+    if (vibe && vibe.k === 'deep') {
+      if (r.nonvinyl || (r.genre && !/rock/i.test(r.genre + ' ' + (r.styles || '')))) return false;
+      if ((collArt.get(cNorm(r.artist)) || []).length > 2 || collSpinInfo(r).n) return false;
+    }
     if (fmt === 'vinyl' && r.nonvinyl) return false;
     if (fmt === 'other' && !r.nonvinyl) return false;
     if (dec) { if (dec === 'old') { if (!(r.yr && r.yr < 1960)) return false; } else if (!(r.yr >= +dec && r.yr < +dec + 10)) return false; }
@@ -1720,16 +1850,19 @@ function collRenderNow() {
   $c('coll-empty').style.display = has ? 'none' : 'block';
   $c('coll-main').style.display = has ? 'block' : 'none';
   const withCov = coll.filter(r => r.cover_thumb || r.cover_url).length;
-  $c('coll-count').textContent = has ? `${collView.length.toLocaleString()} of ${coll.length.toLocaleString()} records` : '';
+  $c('coll-count').textContent = '';
+  const unchecked = coll.some(r => !r.cover_checked);
+  $c('coll-hint').textContent = unchecked && (collVibe || collChips.size) ? 'Genres and vibes fill in as covers are fetched, so some records can’t match yet' : '';
   collUpdateBackfillStatus(withCov);
   if (collMode === 'wheel') wheelRefresh();
   else if (collMode === 'crate') crateRender();
+  else if (collMode === 'stats') collStatsRender();
   else wallRender();
 }
 
 function collSetMode(m) {
   collMode = m;
-  ['wheel', 'crate', 'wall'].forEach(k => {
+  ['wheel', 'crate', 'wall', 'stats'].forEach(k => {
     $c('cp-' + k).style.display = k === m ? 'block' : 'none';
     $c('cm-' + k).classList.toggle('active', k === m);
   });
@@ -1742,6 +1875,11 @@ function collInfoHtml(r) {
   const meta = [r.released && r.released !== '0' ? r.released : '', cArtist(r.label), r.genre].filter(Boolean).join(' · ');
   const fmtLine = [r.format, r.copies > 1 ? `${r.copies} copies` : '', r.media_cond ? 'Media ' + (cGrade(r.media_cond) || r.media_cond) : ''].filter(Boolean).join(' · ');
   const hist = si.n ? `Spun ${si.n}× — last ${cFmtDate(si.last)}` : 'Not logged yet';
+  const q = encodeURIComponent(r.a + ' ' + r.title), qg = encodeURIComponent(r.a + ' ' + r.title + ' album');
+  const nArt = (collArt.get(cNorm(r.artist)) || []).length - 1, nLab = r.label ? (collLab.get(cNorm(r.label)) || []).length - 1 : 0;
+  const more = [nArt > 0 ? `<button class="chip" onclick="collMoreLike(${r.release_id},'artist')">Same artist</button>` : '',
+    nLab > 0 ? `<button class="chip" onclick="collMoreLike(${r.release_id},'label')">Same label</button>` : '',
+    r.yr ? `<button class="chip" onclick="collMoreLike(${r.release_id},'era')">Same era${r.genre ? ' &amp; genre' : ''}</button>` : ''].join('');
   return `<div class="result-card">
     <div class="ri-artist">${esc(r.a)}</div>
     <div class="ri-title">${esc(r.title)}</div>
@@ -1752,7 +1890,21 @@ function collInfoHtml(r) {
     <div class="ri-actions">
       <button class="btn btn-primary" onclick="collLog(${r.release_id})">Log this spin →</button>
       <a class="btn btn-ghost" href="https://www.discogs.com/release/${r.release_id}" target="_blank" rel="noopener">Discogs</a>
-    </div></div>`;
+      <button class="btn btn-ghost" onclick="collTracks(${r.release_id})">Tracklist &amp; credits</button>
+    </div>
+    <div class="ri-links">
+      <a href="https://en.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">Wikipedia</a>
+      <a href="https://www.google.com/search?q=${qg}" target="_blank" rel="noopener">Google</a>
+      <a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <div class="ri-loc">Lives in
+      <select class="filter-sel" onchange="collSetLoc(${r.release_id}, this.value)">
+        <option value="">Not tagged</option>
+        ${Object.entries(COLL_LOCS).map(([k, n]) => `<option value="${k}"${r.location === k ? ' selected' : ''}>${n}</option>`).join('')}
+      </select>
+    </div>
+    ${more ? `<div class="ri-more">More like this ${more}</div>` : ''}
+    <div class="ri-tl" data-tl="${r.release_id}">${collTL.has(r.release_id) ? collTL.get(r.release_id) : ''}</div></div>`;
 }
 
 // ---- log this spin → existing form ----
@@ -1782,7 +1934,7 @@ function collCloseDetail() { $c('coll-modal').classList.remove('open'); }
 // ═══ SPIN ═══
 function wheelRefresh() {
   const n = collView.length;
-  $c('wheel-pool').textContent = n ? `${n.toLocaleString()} record${n === 1 ? '' : 's'} in the pool` : 'Nothing matches those filters';
+  $c('wheel-pool').textContent = n ? '' : 'Nothing matches those filters';
   $c('spin-btn').disabled = !n || wheelBusy;
 }
 async function wheelSpin() {
@@ -1870,7 +2022,7 @@ function wallMore() {
     html += `<button class="wall-tile" title="${esc(r.a + ' — ' + r.title)}" onclick="collDetail(${r.release_id})">${collCover(r, false)}</button>`;
   }
   g.insertAdjacentHTML('beforeend', html); wallShown = end;
-  $c('wall-more').textContent = wallShown < collView.length ? 'Loading more…' : `${collView.length.toLocaleString()} records`;
+  $c('wall-more').textContent = wallShown < collView.length ? 'Loading more…' : '';
 }
 function wallSize(v) { $c('wall-grid').style.setProperty('--tile', v + 'px'); }
 
@@ -1946,7 +2098,7 @@ function collUpdateBackfillStatus(withCov) {
   $c('c-bf-bar').style.width = pct + '%';
   $c('c-bf-btn').textContent = left ? 'Fetch covers' : 'Covers complete';
   $c('c-bf-btn').disabled = !left;
-  $c('c-bf-status').textContent = coll.length ? (left ? `${(coll.length - left).toLocaleString()} of ${coll.length.toLocaleString()} checked` : `${withCov.toLocaleString()} covers found`) : '';
+  $c('c-bf-status').textContent = coll.length ? (left ? `${pct}% of covers checked` : 'Covers complete') : '';
 }
 async function collToggleBackfill() {
   if (backfillRunning) { backfillStop = true; $c('c-bf-btn').textContent = 'Stopping…'; return; }
@@ -1992,13 +2144,120 @@ async function collToggleBackfill() {
     if (pending.length >= 25) { if (!(await flush())) { failedFlush = true; break; } collBuildGenres(); }
     const left = queue.length - done, mins = Math.ceil(left * 1.15 / 60);
     bar.style.width = Math.round(100 * (startChecked + done) / total) + '%';
-    st.textContent = `Fetching… ${(startChecked + done).toLocaleString()} of ${total.toLocaleString()} · about ${mins >= 60 ? Math.floor(mins / 60) + ' h ' + (mins % 60) + ' min' : mins + ' min'} left — keep this tab open and in front`;
+    st.textContent = `Fetching… ${Math.round(100 * (startChecked + done) / total)}% · about ${mins >= 60 ? Math.floor(mins / 60) + ' h ' + (mins % 60) + ' min' : mins + ' min'} left — keep this tab open and in front`;
     await cSleep(1150);
   }
   if (!failedFlush) await flush();
   backfillRunning = false; backfillStop = false;
   collBuildGenres(); collRenderNow();
   showToast(failedFlush ? 'Cover fetch stopped' : 'Covers saved');
+}
+
+// ═══ UPGRADES: location, more-like-this, tracklist, deal 5, stats ═══
+function collBackToWheel(r) {
+  collCloseDetail();
+  if (collMode !== 'wheel') collSetMode('wheel');
+  wheelShow(r, true);
+  window.scrollTo({ top: $c('sec-collection').offsetTop, behavior: 'smooth' });
+}
+function collMoreLike(id, kind) {
+  const r = collById.get(String(id)); if (!r) return;
+  let pool;
+  if (kind === 'artist') pool = collArt.get(cNorm(r.artist)) || [];
+  else if (kind === 'label') pool = collLab.get(cNorm(r.label)) || [];
+  else pool = coll.filter(x => x.yr && Math.floor(x.yr / 10) === Math.floor(r.yr / 10) && (!r.genre || x.genre === r.genre));
+  pool = pool.filter(x => x !== r && !x.nonvinyl && x.location !== 'basement');
+  if (!pool.length) { showToast('Nothing else like that'); return; }
+  collBackToWheel(pool[Math.floor(Math.random() * pool.length)]);
+}
+async function collSetLoc(id, v) {
+  const r = collById.get(String(id)); if (!r) return;
+  if (!currentUser) { openLogin(); return; }
+  const { error } = await db.from('collection').update({ location: v || null }).eq('release_id', r.release_id);
+  if (error) { showToast('Could not save — ' + (error.message || '')); console.error(error); return; }
+  r.location = v || null;
+  showToast(v ? 'Tagged: ' + COLL_LOCS[v] : 'Tag cleared');
+}
+async function collBulkLoc(sel) {
+  const v = sel.value; sel.value = '';
+  if (!v) return;
+  if (!currentUser) { openLogin(); return; }
+  const n = collView.length; if (!n) return;
+  const val = v === 'clear' ? null : v;
+  if (!confirm(val ? `Tag all ${n} records in this view as "${COLL_LOCS[val]}"?` : `Clear the location tag on all ${n} records in this view?`)) return;
+  const ids = collView.map(r => r.release_id);
+  for (let i = 0; i < ids.length; i += 150) {
+    const { error } = await db.from('collection').update({ location: val }).in('release_id', ids.slice(i, i + 150));
+    if (error) { showToast('Could not save — ' + (error.message || '')); console.error(error); return; }
+  }
+  collView.forEach(r => { r.location = val; });
+  collRenderNow();
+  showToast(val ? 'Tagged: ' + COLL_LOCS[val] : 'Tags cleared');
+}
+async function collTracks(id) {
+  const box = [...document.querySelectorAll(`[data-tl="${id}"]`)];
+  if (!box.length) return;
+  if (collTL.has(id)) { box.forEach(b => { b.innerHTML = collTL.get(id); }); return; }
+  box.forEach(b => { b.textContent = 'Loading from Discogs…'; });
+  let d = null, msg = '';
+  try {
+    const res = await fetch(`https://api.discogs.com/releases/${id}`, { headers: DISCOGS_HEADERS });
+    if (res.ok) d = await res.json(); else msg = res.status === 429 ? 'Discogs is busy right now — try again in a minute.' : 'Discogs couldn’t find that one.';
+  } catch (e) { msg = 'Couldn’t reach Discogs — try again.'; }
+  if (!d) { box.forEach(b => { b.textContent = msg; }); return; }
+  const tr = (d.tracklist || []).map(t => t.type_ === 'heading'
+    ? `<div class="tsub">${esc(t.title)}</div>`
+    : `<div class="tr"><span class="tp">${esc(t.position)}</span><span class="tt">${esc(t.title)}</span><span class="td">${esc(t.duration)}</span></div>`).join('');
+  const seen = new Set(), cr = (d.extraartists || []).filter(x => { const k = x.name + x.role; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 16)
+    .map(x => `<div class="tr"><span class="tt">${esc(cArtist(x.name))}</span><span class="td">${esc(x.role)}</span></div>`).join('');
+  const html = (tr ? `<h4>Tracklist</h4>${tr}` : '') + (cr ? `<h4>Credits</h4>${cr}` : '') + (!tr && !cr ? 'No tracklist on Discogs for this one.' : '');
+  collTL.set(id, html);
+  box.forEach(b => { b.innerHTML = html; });
+}
+var dealCur = [];
+function collDeal() {
+  if (!collView.length) { showToast('Nothing matches those filters'); return; }
+  const a = collView.slice(), out = [], seen = new Set();
+  for (let i = 0; i < a.length && out.length < 5; i++) {
+    const j = i + Math.floor(Math.random() * (a.length - i)); [a[i], a[j]] = [a[j], a[i]];
+    const k = cNorm(a[i].artist); if (seen.has(k)) continue;
+    seen.add(k); out.push(a[i]);
+  }
+  for (let i = 0; out.length < Math.min(5, a.length) && i < a.length; i++) if (!out.includes(a[i])) out.push(a[i]);
+  dealCur = out;
+  const label = $c('deal-label').value.trim();
+  $c('deal-out').innerHTML = `<div class="deal-card">
+    <div class="deal-hd">${esc(label ? label + ' — five for the record room' : 'Five for the record room')}</div>
+    <div class="deal-grid">${out.map(r => `<button class="deal-item" onclick="collDetail(${r.release_id})"><div class="dc">${collCover(r, false)}</div><b>${esc(r.a)}</b><i>${esc(r.title)}</i><span>${r.yr ? r.yr : ''}${r.location ? (r.yr ? ' · ' : '') + COLL_LOCS[r.location] : ''}</span></button>`).join('')}</div>
+    <div class="deal-actions"><button class="btn btn-primary" onclick="collDeal()">Deal again</button><button class="btn btn-ghost" onclick="collDealCopy()">Copy list</button><button class="btn btn-ghost" onclick="$c('deal-out').innerHTML=''">Clear</button></div></div>`;
+}
+function collDealCopy() {
+  const label = $c('deal-label').value.trim();
+  const txt = (label ? label + ' — five for the record room' : 'Five for the record room') + '\n' + dealCur.map((r, i) => `${i + 1}. ${r.a} – ${r.title}${r.yr ? ' (' + r.yr + ')' : ''}`).join('\n');
+  const done = () => showToast('List copied');
+  if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, () => showToast('Could not copy'));
+  else showToast('Could not copy');
+}
+function collStatsRender() {
+  const v = collView, nums = $c('stats-nums').checked;
+  const tally = fn => { const m = new Map(); v.forEach(r => { [].concat(fn(r)).forEach(k => { if (k) m.set(k, (m.get(k) || 0) + 1); }); }); return [...m.entries()]; };
+  const top = (e, n) => e.sort((a, b) => b[1] - a[1]).slice(0, n);
+  const bars = (title, e) => {
+    const mx = Math.max(1, ...e.map(x => x[1]));
+    return `<div class="scard"><h3>${title}</h3>${e.length ? e.map(([l, n]) => `<div class="sbar"><span class="sb-l" title="${esc(l)}">${esc(l)}</span><span class="sb-t"><i style="width:${Math.max(3, Math.round(100 * n / mx))}%"></i></span><span class="sb-n">${nums ? n.toLocaleString() : ''}</span></div>`).join('') : '<div class="sb-l">Nothing yet</div>'}</div>`;
+  };
+  if (!v.length) { $c('stats-grid').innerHTML = '<div class="scard">Nothing matches those filters.</div>'; return; }
+  const dec = tally(r => r.yr ? (r.yr < 1960 ? 'Before 1960' : Math.floor(r.yr / 10) * 10 + 's') : '').sort((a, b) => a[0] === 'Before 1960' ? -1 : b[0] === 'Before 1960' ? 1 : a[0].localeCompare(b[0]));
+  const spunN = v.filter(r => collSpinInfo(r).n).length, spunPct = Math.round(100 * spunN / v.length);
+  const locs = tally(r => r.location ? COLL_LOCS[r.location] : 'Not tagged yet').sort((a, b) => b[1] - a[1]);
+  const html = `<div class="scard"><h3>Logged on Now Spinning</h3><div class="sbig">${spunPct}%</div><div class="sbar"><span class="sb-t"><i style="width:${spunPct}%"></i></span></div><div class="sb-l" style="flex:none;margin-top:6px">of this view has been spun and logged</div></div>`
+    + bars('By decade', dec)
+    + bars('Top genres', top(tally(r => r.genre), 10))
+    + bars('Top styles', top(tally(r => (r.styles || '').split(', ')), 12))
+    + bars('Most-owned artists', top(tally(r => r.a), 10))
+    + bars('Top labels', top(tally(r => cArtist(r.label)), 10))
+    + bars('Where it lives', locs);
+  $c('stats-grid').innerHTML = html;
 }
 
 // ═══ INIT / EVENTS ═══
@@ -2035,6 +2294,8 @@ async function initCollection() {
     });
     window.addEventListener('resize', () => { if (collMode === 'crate' && $c('sec-collection').classList.contains('active')) crateLayout(); });
   }
+  if (!$c('deal-label').value) $c('deal-label').value = ['Sunday session', 'Monday', 'Tuesday', 'Hump day', 'Thursday', 'TGIF', 'Saturday spins'][new Date().getDay()];
+  collBuildVibes();
   if (!collLoaded) await loadCollection();
   collRenderNow();
 }
