@@ -356,6 +356,11 @@ main.wide{max-width:1280px}
 #cp-stats{margin-bottom:1.4rem}
 .coll-tools{margin-top:1.2rem}
 @media(max-width:700px){.coll-bar select.filter-sel{width:auto;flex:1 1 calc(50% - 0.3rem)}.coll-bar .search-input{flex:1 1 100%}.coll-tools select.filter-sel{flex:1 1 100%}}
+
+.deal-cap{font-family:var(--font-cond);font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8d8479}
+.deal-row input.deal-lab{-webkit-appearance:none;appearance:none;border-radius:6px;text-align:left;width:170px;font-weight:700}
+.deal-row input.deal-lab::-webkit-search-cancel-button{-webkit-appearance:none}
+.deal-row input.deal-lab::placeholder{color:#6f675d;font-weight:600}
 </style>
 </head>
 <body>
@@ -602,7 +607,8 @@ main.wide{max-width:1280px}
         <button class="spin-btn" id="spin-btn" onclick="wheelSpin()">SPIN</button>
         <div class="deal-row">
           <button class="deal-btn" onclick="collDeal()">Deal 5</button>
-          <input class="deal-lab" id="deal-label" type="text" placeholder="Day label" maxlength="40" autocomplete="off">
+          <span class="deal-cap">Label</span>
+          <input class="deal-lab" id="deal-label" type="search" name="deal_note_nofill" aria-label="Label for your five picks" placeholder="e.g. Hump day" maxlength="40" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" enterkeyhint="done" onkeydown="if(event.key==='Enter'){this.blur();collDeal();}">
         </div>
         <div class="stage-note" id="wheel-pool"></div>
       </div>
